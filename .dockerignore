@@ -1,0 +1,12 @@
+# Docker dosyaları
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Git ve VS Code dosyaları
+.git/
+.vscode/
+
+# Yerelde oluşturulmuş SQLite veritabanı dosyasını KOPYALAMA
+bilet_platformu.sqlite
+bilet_platformu.sqlite-journal

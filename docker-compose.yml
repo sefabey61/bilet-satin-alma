@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  bilet-market-web:
+    # Mevcut dizindeki Dockerfile'ı kullanarak build et
+    build: .
+    
+    # Bilgisayarımızın 8080 portunu, container'ın 80 portuna bağla
+    ports:
+      - "8080:80"
+      
+    # SQLite veritabanının (bilet_platformu.sqlite) ve FPDF dosyalarının
+    # container yeniden başlasa bile kaybolmaması için kalıcı bir volume bağla.
+    volumes:
+      - db_data:/var/www/html
+
+volumes:
+  db_data:
