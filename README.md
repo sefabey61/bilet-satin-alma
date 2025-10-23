@@ -1,41 +1,41 @@
 # Bilet Market (Bilet Satın Alma Platformu)
 
-[cite_start]Bu proje, PHP [cite: 9] [cite_start]ve SQLite [cite: 11] [cite_start]veritabanı kullanılarak geliştirilmiş, çok kullanıcılı (Admin, Firma Admin, Yolcu) [cite: 14] bir otobüs bileti satış platformudur. [cite_start]Proje, Docker ile paketlenmiştir[cite: 52].
+Bu proje, PHP ve SQLite veritabanı kullanılarak geliştirilmiş, çok kullanıcılı (Admin, Firma Admin, Yolcu) bir otobüs bileti satış platformudur. Proje, Docker ile paketlenmiştir.
 
 ## Proje Amacı
 
-[cite_start]Bu projenin amacı, dinamik, veritabanı destekli ve çok kullanıcılı bir otobüs bileti satış platformu geliştirmektir[cite: 6].
+Bu projenin amacı, dinamik, veritabanı destekli ve çok kullanıcılı bir otobüs bileti satış platformu geliştirmektir.
 
 ## Teknolojiler
-* [cite_start]**Programlama Dili:** PHP [cite: 9]
-* [cite_start]**Veritabanı:** SQLite [cite: 11]
-* [cite_start]**Arayüz:** HTML & CSS [cite: 10] (Mor/Siyah Tema)
+* **Programlama Dili:** PHP
+* **Veritabanı:** SQLite
+* **Arayüz:** HTML & CSS (Mor/Siyah Tema)
 * **PDF Kütüphanesi:** FPDF
-* [cite_start]**Paketleme:** Docker [cite: 52]
+* **Paketleme:** Docker
 
 ## Kullanıcı Rolleri ve Yetkiler
 
-[cite_start]Sistemde 4 farklı kullanıcı rolü bulunmaktadır[cite: 14, 15, 20, 26, 30]:
+Sistemde 4 farklı kullanıcı rolü bulunmaktadır:
 
 1.  **Ziyaretçi (Giriş Yapmamış):**
-    * [cite_start]Ana sayfada seferleri listeleyebilir[cite: 16].
-    * [cite_start]Sefer detaylarını görebilir ancak bilet alamaz[cite: 17, 18].
+    * Ana sayfada seferleri listeleyebilir.
+    * Sefer detaylarını görebilir ancak bilet alamaz.
 
 2.  **User (Yolcu):**
-    * [cite_start]Sisteme kayıt olabilir ve giriş yapabilir[cite: 20].
-    * [cite_start]Seferleri listeleyebilir, koltuk seçebilir ve sanal kredisiyle bilet satın alabilir[cite: 21, 22].
-    * [cite_start]İndirim kuponu kullanabilir[cite: 36].
-    * [cite_start]Satın aldığı biletleri listeleyebilir, PDF olarak indirebilir[cite: 23].
-    * [cite_start]Kalkış saatine 1 saat kalana kadar biletini iptal edebilir ve ücret iadesi alabilir[cite: 24, 25].
+    * Sisteme kayıt olabilir ve giriş yapabilir.
+    * Seferleri listeleyebilir, koltuk seçebilir ve sanal kredisiyle bilet satın alabilir.
+    * İndirim kuponu kullanabilir.
+    * Satın aldığı biletleri listeleyebilir, PDF olarak indirebilir.
+    * Kalkış saatine 1 saat kalana kadar biletini iptal edebilir ve ücret iadesi alabilir.
 
 3.  **Firma Admin (Firma Yetkilisi):**
-    * [cite_start]Sadece kendi firmasına ait seferleri yönetebilir (CRUD)[cite: 27, 29].
-    * [cite_start]Yeni sefer oluşturabilir, mevcutları düzenleyebilir veya silebilir[cite: 28].
+    * Sadece kendi firmasına ait seferleri yönetebilir (CRUD).
+    * Yeni sefer oluşturabilir, mevcutları düzenleyebilir veya silebilir.
 
 4.  **Admin (Sistem Yöneticisi):**
-    * [cite_start]Yeni otobüs firmaları oluşturabilir, düzenleyebilir veya silebilir[cite: 32].
-    * [cite_start]Yeni "Firma Admin" kullanıcıları oluşturabilir ve bu kullanıcıları firmalara atayabilir[cite: 33].
-    * [cite_start]İndirim kuponları (Kod, Oran, Limit, Son Kullanma Tarihi) oluşturabilir ve yönetebilir[cite: 34].
+    * Yeni otobüs firmaları oluşturabilir, düzenleyebilir veya silebilir.
+    * Yeni "Firma Admin" kullanıcıları oluşturabilir ve bu kullanıcıları firmalara atayabilir.
+    * İndirim kuponları (Kod, Oran, Limit, Son Kullanma Tarihi) oluşturabilir ve yönetebilir.
 
 ---
 
